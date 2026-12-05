@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.DS_Store
+.vscode/*.local.json
+examples/build-project/packages/
+examples/build-project/build/
+examples/build-project/outputs/
+showcase/runs/*
+!showcase/runs/README.md

@@ -1,0 +1,100 @@
+{
+  "description": "19 Aspose.TeX for C++ showcase questions covering Plain TeX job configuration, LaTeX conversion to PDF, XPS, BMP and SVG, PDF and XPS output streams, PDF save options, PNG resolution, working directories, job names, custom TeX formats, package handling, ligatures, repeated jobs, graphics rasterization, font subsetting, and LaTeX file checking and repair.",
+  "cases": [
+    {
+      "query_id": "getting-started-02",
+      "group": "getting-started",
+      "question": "How to configure a Plain TeX job?"
+    },
+    {
+      "query_id": "pdf-01",
+      "group": "pdf",
+      "question": "How to convert a LaTeX file to PDF?"
+    },
+    {
+      "query_id": "pdf-03",
+      "group": "pdf",
+      "question": "How to write PDF output to a stream?"
+    },
+    {
+      "query_id": "pdf-04",
+      "group": "pdf",
+      "question": "How to configure PDF save options?"
+    },
+    {
+      "query_id": "images-04",
+      "group": "images",
+      "question": "How to set PNG output resolution?"
+    },
+    {
+      "query_id": "xps-01",
+      "group": "xps",
+      "question": "How to convert a LaTeX file to XPS?"
+    },
+    {
+      "query_id": "xps-02",
+      "group": "xps",
+      "question": "How to write XPS output to a stream?"
+    },
+    {
+      "query_id": "working-directories-01",
+      "group": "working-directories",
+      "question": "How to set input and output directories?"
+    },
+    {
+      "query_id": "terminal-03",
+      "group": "terminal",
+      "question": "How to set a custom job name?"
+    },
+    {
+      "query_id": "custom-formats-01",
+      "group": "custom-formats",
+      "question": "How to create a custom TeX format?"
+    },
+    {
+      "query_id": "latex-03",
+      "group": "latex",
+      "question": "How to supply missing LaTeX packages?"
+    },
+    {
+      "query_id": "latex-to-image-04",
+      "group": "latex-to-image",
+      "question": "How to convert LaTeX to BMP?"
+    },
+    {
+      "query_id": "latex-to-image-05",
+      "group": "latex-to-image",
+      "question": "How to convert LaTeX to SVG?"
+    },
+    {
+      "query_id": "tex-options-04",
+      "group": "tex-options",
+      "question": "How to ignore missing packages?"
+    },
+    {
+      "query_id": "tex-options-05",
+      "group": "tex-options",
+      "question": "How to avoid building ligatures?"
+    },
+    {
+      "query_id": "tex-options-06",
+      "group": "tex-options",
+      "question": "How to repeat the job?"
+    },
+    {
+      "query_id": "tex-options-08",
+      "group": "tex-options",
+      "question": "How to turn graphics to raster images?"
+    },
+    {
+      "query_id": "tex-options-09",
+      "group": "tex-options",
+      "question": "How to subset fonts?"
+    },
+    {
+      "query_id": "latex-repair-01",
+      "group": "latex-repair",
+      "question": "How to check and repair a LaTeX file?"
+    }
+  ]
+}

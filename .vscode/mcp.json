@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "tex-cpp": {
+      "type": "http",
+      "url": "http://127.0.0.1:18082/tex/cpp/mcp/v1/streamable-http"
+    }
+  }
+}

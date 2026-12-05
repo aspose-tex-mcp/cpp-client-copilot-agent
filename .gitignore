@@ -11,5 +11,3 @@ __pycache__/
 examples/build-project/packages/
 examples/build-project/build/
 examples/build-project/outputs/
-showcase/runs/*
-!showcase/runs/README.md
